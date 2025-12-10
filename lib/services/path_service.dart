@@ -5,8 +5,7 @@ import 'dart:ui' as ui;
 import 'dart:math' as math;
 import 'dart:typed_data';
 
-/// PathService: converts drawable SVG elements into ui.Path objects.
-/// Supports element-level `transform` (translate, scale, rotate, matrix).
+
 class PathService {
   final Map<String, ui.Path> paths = {};
 

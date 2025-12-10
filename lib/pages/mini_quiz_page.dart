@@ -121,16 +121,16 @@ class _MiniQuizPageState extends State<MiniQuizPage> {
                 "If you stop medicine early, the germs can come back and cause rheumatic fever or heart problems.",
           ),
           QuizQuestion(
-            question: "How long should you usually take medicine for sore throat?",
+            question: "What happens if someone repeatedly gets untreated sore throats?",
             options: [
-              "Only 1 day",
-              "Until friends tell you to stop",
-              "For all 10 days as told",
-              "Only when you feel pain"
+              "They become stronger",
+               "Nothing serious",
+              "They get more hungry",
+              "Their heart valves may get damaged"
             ],
-            correctAnswer: 2,
+            correctAnswer: 3,
             explanation:
-                "You must take the medicine for the full 10 days exactly as the clinic tells you.",
+                "Repeated untreated throat infections increase the risk of Heart valve damage .",
           ),
         ];
       case 3:

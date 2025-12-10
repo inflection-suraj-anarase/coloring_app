@@ -225,7 +225,7 @@ class _QuizPageState extends State<QuizPage> {
             mainAxisSize: MainAxisSize.min,
             children: [
 
-              // ✅ Centered Title — No icon
+              
               Text(
                 'Quiz Complete!',
                 textAlign: TextAlign.center,

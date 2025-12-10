@@ -1,8 +1,4 @@
 // lib/services/hit_test_service.dart
-// ====================================
-// CRITICAL FIX: Changed from math.max to math.min to match BoxFit.contain
-// This ensures hit-testing works correctly on ALL device sizes
-
 import 'dart:ui' as ui;
 import 'dart:typed_data';
 import 'dart:math' as math;
@@ -14,15 +10,14 @@ class HitTestService {
 
   HitTestService({required this.paths, required this.viewBox});
 
-  /// localPos and widgetSize are in Flutter/widget coordinate space
+
   String? hitTest(ui.Offset localPos, ui.Size widgetSize) {
     if (paths.isEmpty || viewBox.width == 0 || viewBox.height == 0) return null;
 
     final sx = widgetSize.width / viewBox.width;
     final sy = widgetSize.height / viewBox.height;
 
-    // ✅ FIXED: Use math.min for BoxFit.contain (was math.max for cover)
-    // This ensures the entire SVG fits within the widget without cropping
+    
     final scale = math.min(sx, sy);
 
     final drawnW = viewBox.width * scale;

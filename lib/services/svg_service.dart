@@ -2,7 +2,7 @@
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:xml/xml.dart';
 import 'dart:async';
-import 'dart:developer' as developer; // use developer.log instead of print
+import 'dart:developer' as developer; 
 
 class ViewBox {
   final double minX, minY, width, height;
@@ -116,7 +116,7 @@ class SvgService {
     }
   }
 
-  /// Simple fallback rectangle SVG if real asset fails
+
   String _defaultFallbackSvg() {
     return """
     <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">

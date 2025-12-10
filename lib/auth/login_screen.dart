@@ -1,5 +1,3 @@
-// UPDATED login_screen.dart with simultaneous validation for all fields
-// Replace your entire lib/auth/login_screen.dart file with this code
 
 import 'package:flutter/material.dart';
 import '../services/db_service.dart';
